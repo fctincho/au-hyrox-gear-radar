@@ -1,0 +1,27 @@
+{
+  "retailers": {
+    "verve": {"name": "VERVE Fitness", "base_url": "https://www.vervefitness.com.au", "affiliate_network": "Commission Factory", "commission_rate": "5% (confirmed live program, AOV $600+)"},
+    "lifespan": {"name": "Lifespan Fitness", "base_url": "https://www.lifespanfitness.com.au", "affiliate_network": "unconfirmed - check at onboarding", "commission_rate": "unconfirmed"}
+  },
+  "products": [
+    {"id": "verve-sled", "category": "sled", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-sled"},
+    {"id": "verve-strongman-sandbag", "category": "sandbag", "retailer": "verve", "url": "https://www.vervefitness.com.au/products/verve-strongman-sandbags"},
+    {"id": "verve-power-bag", "category": "sandbag", "retailer": "verve", "url": "https://www.vervefitness.com.au/products/verve-power-bags"},
+    {"id": "verve-wall-ball-8lb", "category": "wall_ball", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-wall-ball-8lb"},
+    {"id": "verve-wall-ball-14lb", "category": "wall_ball", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-wall-ball-14lb"},
+    {"id": "verve-wall-ball-20lb", "category": "wall_ball", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-wall-ball-20lb"},
+    {"id": "verve-wall-ball-30lb", "category": "wall_ball", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-wall-ball-30lb"},
+    {"id": "verve-tactical-vest-black", "category": "weighted_vest", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-tactical-vest-plate-carrier-black"},
+    {"id": "verve-tactical-vest-green", "category": "weighted_vest", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-tactical-vest-plate-carrier-green"},
+    {"id": "verve-battle-rope-15m", "category": "battle_rope", "retailer": "verve", "url": "https://www.vervefitness.com.au/collections/functional-fitness-equipment/products/verve-premium-nylon-battle-rope-with-aluminium-handles-15m"},
+    {"id": "lifespan-wallball-4kg", "category": "wall_ball", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/cortex-4kg-hx-wall-ball"},
+    {"id": "lifespan-wallball-6kg", "category": "wall_ball", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/cortex-6kg-hx-wall-ball"},
+    {"id": "lifespan-wallball-9kg", "category": "wall_ball", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/cortex-9kg-hx-wall-ball"},
+    {"id": "lifespan-kettlebell-8kg", "category": "kettlebell", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/kettlebell-vinyl-8kg"},
+    {"id": "lifespan-kettlebell-12kg", "category": "kettlebell", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/kettlebell-vinyl-12kg"},
+    {"id": "lifespan-kettlebell-16kg", "category": "kettlebell", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/kettlebell-vinyl-16kg"},
+    {"id": "lifespan-kettlebell-20kg", "category": "kettlebell", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/kettlebell-vinyl-20kg"},
+    {"id": "lifespan-slamball-8kg", "category": "slam_ball", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/slam-ball-x-8kg-1"},
+    {"id": "lifespan-slamball-12kg", "category": "slam_ball", "retailer": "lifespan", "url": "https://www.lifespanfitness.com.au/products/slam-ball-x-12kg-1"}
+  ]
+}
