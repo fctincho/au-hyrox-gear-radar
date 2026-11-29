@@ -13,7 +13,7 @@ from collections import defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS_PATH = os.path.join(ROOT, "products.json")
 LATEST_PATH = os.path.join(ROOT, "data", "latest_prices.json")
-SITE_PATH = os.path.join(ROOT, "site", "index.html")
+SITE_PATH = os.path.join(ROOT, "docs", "index.html")
 
 CATEGORY_LABELS = {
     "sled": "Sleds", "sandbag": "Sandbags", "wall_ball": "Wall Balls",
